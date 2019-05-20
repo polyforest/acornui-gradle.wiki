@@ -113,3 +113,9 @@ fabric.properties
 # Editor-based Rest Client
 .idea/httpRequests
 
+# Kotlin - Project Specific
+.idea/**/kotlinScripting.xml
+
+# General - Project Specific
+.idea/**/misc.xml
+
